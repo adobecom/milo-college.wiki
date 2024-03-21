@@ -10,4 +10,4 @@ If you make a project based on Milo College, it should work with almost no chang
 If you want to use IMS or Global Nav + Profile, you will need to setup an IMS clientid and scopes for your project. Depending on your needs, you may only need to set one value.
 
 * `imsClientId` - Required for any usage of IMS.
-* `imsScope` - You can customize IMS scopes or use default ones. Custom scopes must be set up in the IMS self-service tool for your client ID. Default scopes are 'AdobeID, openid, gnav', but if using Universal Navigation, 'pps.read, firefly_api' are added.
+* `imsScope` - You can define your own IMS scopes. If not, the default ones will be used. Defined scopes must be set up in the IMS self-service tool for your client ID. Default scopes are 'AdobeID, openid, gnav,' but if using Universal Navigation, 'pps.read, firefly_api' are added.
